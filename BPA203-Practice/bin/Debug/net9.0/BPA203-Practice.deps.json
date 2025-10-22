@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BPA203-Practice/1.0.0": {
+        "runtime": {
+          "BPA203-Practice.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BPA203-Practice/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/bin/Debug/net9.0/BPA203-Practice
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/bin/Debug/net9.0/BPA203-Practice.deps.json
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/bin/Debug/net9.0/BPA203-Practice.runtimeconfig.json
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/bin/Debug/net9.0/BPA203-Practice.dll
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/bin/Debug/net9.0/BPA203-Practice.pdb
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.AssemblyInfoInputs.cache
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.AssemblyInfo.cs
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.csproj.CoreCompileInputs.cache
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.dll
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/refint/BPA203-Practice.dll
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.pdb
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.genruntimeconfig.cache
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/ref/BPA203-Practice.dll
