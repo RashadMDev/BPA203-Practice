@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BPA203-Practice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9364495ac7c728f63ad5b8aa378ffb95c5ec928b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BPA203-Practice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BPA203-Practice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

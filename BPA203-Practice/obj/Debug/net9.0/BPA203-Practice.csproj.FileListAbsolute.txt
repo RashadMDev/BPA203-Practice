@@ -12,3 +12,4 @@
 /Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.pdb
 /Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.genruntimeconfig.cache
 /Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/ref/BPA203-Practice.dll
+/Users/rashad/Desktop/BPA203-Practice/BPA203-Practice/obj/Debug/net9.0/BPA203-Practice.sourcelink.json
